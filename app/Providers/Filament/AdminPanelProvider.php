@@ -29,8 +29,24 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->login()
             ->colors([
-                'primary' => Color::Amber,
+                'primary' =>  [
+        50  => 'oklch(0.975 0.012 252.4)',
+        100 => 'oklch(0.940 0.025 252.4)',
+        200 => 'oklch(0.880 0.045 252.4)',
+        300 => 'oklch(0.780 0.065 252.4)',
+        400 => 'oklch(0.640 0.075 252.4)',
+        500 => 'oklch(0.480 0.078 252.4)',
+        600 => 'oklch(0.321 0.075 252.4)',   // = #123458
+        700 => 'oklch(0.270 0.065 252.4)',
+        800 => 'oklch(0.230 0.055 252.4)',
+        900 => 'oklch(0.190 0.045 252.4)',
+        950 => 'oklch(0.150 0.035 252.4)',
+    ],
+                'info'    => Color::hex('#4E8D9C'),
+                'success' => Color::hex('#85C79A'),
             ])
+            ->brandName('Rapor Mandiri')
+            ->darkMode(false)
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\Filament\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\Filament\Pages')
             ->pages([
